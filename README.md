@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Itsthilak/leetcode-problems/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Itsthilak/leetcode-problems/tree/master/0242-valid-anagram) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -31,9 +32,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Itsthilak/leetcode-problems/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/Itsthilak/leetcode-problems/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Itsthilak/leetcode-problems/tree/master/0412-fizz-buzz) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Itsthilak/leetcode-problems/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
